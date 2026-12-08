@@ -19236,3 +19236,9 @@
 {"time": "2026-12-07T21:19:09Z", "hero": "widowmaker", "name": "Widowmaker", "role": "DAMAGE", "region": "asia", "mode": "quickplay", "kind": "change", "metric": "pickrate", "before": 11.3, "after": 11.2, "delta": -0.1}
 {"time": "2026-12-07T21:19:09Z", "hero": "wuyang", "name": "Wuyang", "role": "SUPPORT", "region": "asia", "mode": "quickplay", "kind": "change", "metric": "pickrate", "before": 7.1, "after": 7.0, "delta": -0.1}
 {"time": "2026-12-07T21:19:09Z", "hero": "zenyatta", "name": "Zenyatta", "role": "SUPPORT", "region": "asia", "mode": "quickplay", "kind": "change", "metric": "pickrate", "before": 11.4, "after": 11.5, "delta": 0.1}
+{"time": "2026-12-08T22:58:43Z", "hero": "hudson", "name": "Hudson", "role": "DAMAGE", "region": "us", "mode": "competitive", "kind": "added", "metric": null, "before": null, "after": null}
+{"time": "2026-12-08T22:58:43Z", "hero": "hudson", "name": "Hudson", "role": "DAMAGE", "region": "us", "mode": "quickplay", "kind": "added", "metric": null, "before": null, "after": null}
+{"time": "2026-12-08T22:58:43Z", "hero": "hudson", "name": "Hudson", "role": "DAMAGE", "region": "eu", "mode": "competitive", "kind": "added", "metric": null, "before": null, "after": null}
+{"time": "2026-12-08T22:58:43Z", "hero": "hudson", "name": "Hudson", "role": "DAMAGE", "region": "eu", "mode": "quickplay", "kind": "added", "metric": null, "before": null, "after": null}
+{"time": "2026-12-08T22:58:43Z", "hero": "hudson", "name": "Hudson", "role": "DAMAGE", "region": "asia", "mode": "competitive", "kind": "added", "metric": null, "before": null, "after": null}
+{"time": "2026-12-08T22:58:43Z", "hero": "hudson", "name": "Hudson", "role": "DAMAGE", "region": "asia", "mode": "quickplay", "kind": "added", "metric": null, "before": null, "after": null}

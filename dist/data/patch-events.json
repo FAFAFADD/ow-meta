@@ -250086,5 +250086,77 @@
     "before": 11.4,
     "after": 11.5,
     "delta": 0.1
+  },
+  {
+    "time": "2026-12-08T22:58:43Z",
+    "hero": "hudson",
+    "name": "Hudson",
+    "role": "DAMAGE",
+    "region": "us",
+    "mode": "competitive",
+    "kind": "added",
+    "metric": null,
+    "before": null,
+    "after": null
+  },
+  {
+    "time": "2026-12-08T22:58:43Z",
+    "hero": "hudson",
+    "name": "Hudson",
+    "role": "DAMAGE",
+    "region": "us",
+    "mode": "quickplay",
+    "kind": "added",
+    "metric": null,
+    "before": null,
+    "after": null
+  },
+  {
+    "time": "2026-12-08T22:58:43Z",
+    "hero": "hudson",
+    "name": "Hudson",
+    "role": "DAMAGE",
+    "region": "eu",
+    "mode": "competitive",
+    "kind": "added",
+    "metric": null,
+    "before": null,
+    "after": null
+  },
+  {
+    "time": "2026-12-08T22:58:43Z",
+    "hero": "hudson",
+    "name": "Hudson",
+    "role": "DAMAGE",
+    "region": "eu",
+    "mode": "quickplay",
+    "kind": "added",
+    "metric": null,
+    "before": null,
+    "after": null
+  },
+  {
+    "time": "2026-12-08T22:58:43Z",
+    "hero": "hudson",
+    "name": "Hudson",
+    "role": "DAMAGE",
+    "region": "asia",
+    "mode": "competitive",
+    "kind": "added",
+    "metric": null,
+    "before": null,
+    "after": null
+  },
+  {
+    "time": "2026-12-08T22:58:43Z",
+    "hero": "hudson",
+    "name": "Hudson",
+    "role": "DAMAGE",
+    "region": "asia",
+    "mode": "quickplay",
+    "kind": "added",
+    "metric": null,
+    "before": null,
+    "after": null
   }
 ]

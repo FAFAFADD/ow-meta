@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T09:34:02.215942Z",
+  "capturedAt": "2026-12-08T22:58:43.066758Z",
   "us": {
     "competitive": [
       {
@@ -100,6 +100,17 @@
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
+      },
+      {
+        "id": "hudson",
+        "name": "Hudson",
+        "role": "DAMAGE",
+        "subrole": "specialist",
+        "winrate": -1,
+        "pickrate": -1,
+        "banrate": -1,
+        "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
+        "color": "3e2f2fff"
       },
       {
         "id": "junkrat",
@@ -696,6 +707,17 @@
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
+      },
+      {
+        "id": "hudson",
+        "name": "Hudson",
+        "role": "DAMAGE",
+        "subrole": "specialist",
+        "winrate": -1,
+        "pickrate": -1,
+        "banrate": -1,
+        "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
+        "color": "3e2f2fff"
       },
       {
         "id": "junkrat",
@@ -1296,6 +1318,17 @@
         "color": "b2a865ff"
       },
       {
+        "id": "hudson",
+        "name": "Hudson",
+        "role": "DAMAGE",
+        "subrole": "specialist",
+        "winrate": -1,
+        "pickrate": -1,
+        "banrate": -1,
+        "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
+        "color": "3e2f2fff"
+      },
+      {
         "id": "junkrat",
         "name": "Junkrat",
         "role": "DAMAGE",
@@ -1890,6 +1923,17 @@
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
+      },
+      {
+        "id": "hudson",
+        "name": "Hudson",
+        "role": "DAMAGE",
+        "subrole": "specialist",
+        "winrate": -1,
+        "pickrate": -1,
+        "banrate": -1,
+        "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
+        "color": "3e2f2fff"
       },
       {
         "id": "junkrat",
@@ -2490,6 +2534,17 @@
         "color": "b2a865ff"
       },
       {
+        "id": "hudson",
+        "name": "Hudson",
+        "role": "DAMAGE",
+        "subrole": "specialist",
+        "winrate": -1,
+        "pickrate": -1,
+        "banrate": -1,
+        "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
+        "color": "3e2f2fff"
+      },
+      {
         "id": "junkrat",
         "name": "Junkrat",
         "role": "DAMAGE",
@@ -3084,6 +3139,17 @@
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
+      },
+      {
+        "id": "hudson",
+        "name": "Hudson",
+        "role": "DAMAGE",
+        "subrole": "specialist",
+        "winrate": -1,
+        "pickrate": -1,
+        "banrate": -1,
+        "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
+        "color": "3e2f2fff"
       },
       {
         "id": "junkrat",
