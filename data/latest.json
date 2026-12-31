@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T11:52:45.554721Z",
+  "capturedAt": "2026-12-31T19:26:29.068459Z",
   "us": {
     "competitive": [
       {
@@ -74,7 +74,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 46.7,
-        "pickrate": 5.2,
+        "pickrate": 5.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/811963897c352d9f178bec882d94bd0281074feee7c429c5145b6b8ea8ebe862.png",
         "color": "3f93ffff"
@@ -85,7 +85,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 10.3,
+        "pickrate": 10.4,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/156b12c20b1aea872c1eeb5bb37a7de1047b2ab30ecefd0663a8925badde1ea8.png",
         "color": "80fb00ff"
@@ -95,8 +95,8 @@
         "name": "Hanzo",
         "role": "DAMAGE",
         "subrole": "sharpshooter",
-        "winrate": 49.4,
-        "pickrate": 8.8,
+        "winrate": 49.5,
+        "pickrate": 8.9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
@@ -107,7 +107,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 49.3,
-        "pickrate": 30.3,
+        "pickrate": 29.5,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
         "color": "3e2f2fff"
@@ -117,7 +117,7 @@
         "name": "Junkrat",
         "role": "DAMAGE",
         "subrole": "specialist",
-        "winrate": 53.1,
+        "winrate": 53,
         "pickrate": 12.6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7660b9fc6f25f30858fdd8797fe0d52b2306f1e78fef99843f58a274e69af046.png",
@@ -129,7 +129,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 54,
-        "pickrate": 7.6,
+        "pickrate": 7.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a55ced3bd597fb08e0fde9dc007f8543ac616ba98ca3db9b0e4d871a8ae17f8.png",
         "color": "469af0ff"
@@ -151,7 +151,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 5.9,
+        "pickrate": 6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/dc6ff07ac790c00dc95a40882449617bb6e0e38906b353a630cffe0c815270a9.png",
         "color": "5e001aff"
@@ -161,8 +161,8 @@
         "name": "Shion",
         "role": "DAMAGE",
         "subrole": "flanker",
-        "winrate": 50.8,
-        "pickrate": 11.2,
+        "winrate": 50.7,
+        "pickrate": 11.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/070481cf871590a2b45a51d1335f9fe3d65eb4e4d361ecdd998b34fae2ed65d5.png",
         "color": "f6f6f6ff"
@@ -173,7 +173,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 50.4,
-        "pickrate": 14.2,
+        "pickrate": 14.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
         "color": "fe8da8ff"
@@ -195,7 +195,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 47.4,
-        "pickrate": 8.9,
+        "pickrate": 9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c93b5f0a528c40473188f77cc2a267aee7d5b6cf5c9e104105d634b4388674e2.png",
         "color": "445275ff"
@@ -272,7 +272,7 @@
         "role": "SUPPORT",
         "subrole": "tactician",
         "winrate": 45.7,
-        "pickrate": 21.4,
+        "pickrate": 21.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/985b06beae46b7ba3ca87d1512d0fc62ca7f206ceca58ef16fc44d43a1cc84ed.png",
         "color": "48699eff"
@@ -304,7 +304,7 @@
         "name": "Doctrine",
         "role": "SUPPORT",
         "subrole": "survivor",
-        "winrate": 47.4,
+        "winrate": 47.5,
         "pickrate": 8.2,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2492a15c575c12314907d0d77501ec337b4d56796bc7f03e5dfb50d415612bae.png",
@@ -316,7 +316,7 @@
         "role": "SUPPORT",
         "subrole": "survivor",
         "winrate": 50.6,
-        "pickrate": 4.6,
+        "pickrate": 4.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ce42d1455e03e79f321345fea84b27a8918b5db8bd7ab9b2ca9e569606ede9e4.png",
         "color": "a58c54ff"
@@ -459,7 +459,7 @@
         "role": "TANK",
         "subrole": "initiator",
         "winrate": 45.3,
-        "pickrate": 7.7,
+        "pickrate": 7.8,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/df5a5532862d9292634fb3dc0e51a4705aa601de65e5e815513ccc663d84de56.png",
         "color": "fc79bdff"
@@ -525,7 +525,7 @@
         "role": "TANK",
         "subrole": "bruiser",
         "winrate": 46.6,
-        "pickrate": 10.6,
+        "pickrate": 10.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a73958a28551f5254f3ab3f97c5f5f8d698a95c0b6a515d1a2b1caac169205a6.png",
         "color": "106f04ff"
@@ -681,7 +681,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 46.7,
-        "pickrate": 5.2,
+        "pickrate": 5.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/811963897c352d9f178bec882d94bd0281074feee7c429c5145b6b8ea8ebe862.png",
         "color": "3f93ffff"
@@ -692,7 +692,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 10.3,
+        "pickrate": 10.4,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/156b12c20b1aea872c1eeb5bb37a7de1047b2ab30ecefd0663a8925badde1ea8.png",
         "color": "80fb00ff"
@@ -702,8 +702,8 @@
         "name": "Hanzo",
         "role": "DAMAGE",
         "subrole": "sharpshooter",
-        "winrate": 49.4,
-        "pickrate": 8.8,
+        "winrate": 49.5,
+        "pickrate": 8.9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
@@ -714,7 +714,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 49.3,
-        "pickrate": 30.3,
+        "pickrate": 29.5,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
         "color": "3e2f2fff"
@@ -724,7 +724,7 @@
         "name": "Junkrat",
         "role": "DAMAGE",
         "subrole": "specialist",
-        "winrate": 53.1,
+        "winrate": 53,
         "pickrate": 12.6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7660b9fc6f25f30858fdd8797fe0d52b2306f1e78fef99843f58a274e69af046.png",
@@ -736,7 +736,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 54,
-        "pickrate": 7.6,
+        "pickrate": 7.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a55ced3bd597fb08e0fde9dc007f8543ac616ba98ca3db9b0e4d871a8ae17f8.png",
         "color": "469af0ff"
@@ -758,7 +758,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 5.9,
+        "pickrate": 6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/dc6ff07ac790c00dc95a40882449617bb6e0e38906b353a630cffe0c815270a9.png",
         "color": "5e001aff"
@@ -768,8 +768,8 @@
         "name": "Shion",
         "role": "DAMAGE",
         "subrole": "flanker",
-        "winrate": 50.8,
-        "pickrate": 11.2,
+        "winrate": 50.7,
+        "pickrate": 11.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/070481cf871590a2b45a51d1335f9fe3d65eb4e4d361ecdd998b34fae2ed65d5.png",
         "color": "f6f6f6ff"
@@ -780,7 +780,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 50.4,
-        "pickrate": 14.2,
+        "pickrate": 14.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
         "color": "fe8da8ff"
@@ -802,7 +802,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 47.4,
-        "pickrate": 8.9,
+        "pickrate": 9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c93b5f0a528c40473188f77cc2a267aee7d5b6cf5c9e104105d634b4388674e2.png",
         "color": "445275ff"
@@ -879,7 +879,7 @@
         "role": "SUPPORT",
         "subrole": "tactician",
         "winrate": 45.7,
-        "pickrate": 21.4,
+        "pickrate": 21.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/985b06beae46b7ba3ca87d1512d0fc62ca7f206ceca58ef16fc44d43a1cc84ed.png",
         "color": "48699eff"
@@ -911,7 +911,7 @@
         "name": "Doctrine",
         "role": "SUPPORT",
         "subrole": "survivor",
-        "winrate": 47.4,
+        "winrate": 47.5,
         "pickrate": 8.2,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2492a15c575c12314907d0d77501ec337b4d56796bc7f03e5dfb50d415612bae.png",
@@ -923,7 +923,7 @@
         "role": "SUPPORT",
         "subrole": "survivor",
         "winrate": 50.6,
-        "pickrate": 4.6,
+        "pickrate": 4.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ce42d1455e03e79f321345fea84b27a8918b5db8bd7ab9b2ca9e569606ede9e4.png",
         "color": "a58c54ff"
@@ -1066,7 +1066,7 @@
         "role": "TANK",
         "subrole": "initiator",
         "winrate": 45.3,
-        "pickrate": 7.7,
+        "pickrate": 7.8,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/df5a5532862d9292634fb3dc0e51a4705aa601de65e5e815513ccc663d84de56.png",
         "color": "fc79bdff"
@@ -1132,7 +1132,7 @@
         "role": "TANK",
         "subrole": "bruiser",
         "winrate": 46.6,
-        "pickrate": 10.6,
+        "pickrate": 10.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a73958a28551f5254f3ab3f97c5f5f8d698a95c0b6a515d1a2b1caac169205a6.png",
         "color": "106f04ff"
@@ -1290,7 +1290,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 46.7,
-        "pickrate": 5.2,
+        "pickrate": 5.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/811963897c352d9f178bec882d94bd0281074feee7c429c5145b6b8ea8ebe862.png",
         "color": "3f93ffff"
@@ -1301,7 +1301,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 10.3,
+        "pickrate": 10.4,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/156b12c20b1aea872c1eeb5bb37a7de1047b2ab30ecefd0663a8925badde1ea8.png",
         "color": "80fb00ff"
@@ -1311,8 +1311,8 @@
         "name": "Hanzo",
         "role": "DAMAGE",
         "subrole": "sharpshooter",
-        "winrate": 49.4,
-        "pickrate": 8.8,
+        "winrate": 49.5,
+        "pickrate": 8.9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
@@ -1323,7 +1323,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 49.3,
-        "pickrate": 30.3,
+        "pickrate": 29.5,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
         "color": "3e2f2fff"
@@ -1333,7 +1333,7 @@
         "name": "Junkrat",
         "role": "DAMAGE",
         "subrole": "specialist",
-        "winrate": 53.1,
+        "winrate": 53,
         "pickrate": 12.6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7660b9fc6f25f30858fdd8797fe0d52b2306f1e78fef99843f58a274e69af046.png",
@@ -1345,7 +1345,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 54,
-        "pickrate": 7.6,
+        "pickrate": 7.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a55ced3bd597fb08e0fde9dc007f8543ac616ba98ca3db9b0e4d871a8ae17f8.png",
         "color": "469af0ff"
@@ -1367,7 +1367,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 5.9,
+        "pickrate": 6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/dc6ff07ac790c00dc95a40882449617bb6e0e38906b353a630cffe0c815270a9.png",
         "color": "5e001aff"
@@ -1377,8 +1377,8 @@
         "name": "Shion",
         "role": "DAMAGE",
         "subrole": "flanker",
-        "winrate": 50.8,
-        "pickrate": 11.2,
+        "winrate": 50.7,
+        "pickrate": 11.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/070481cf871590a2b45a51d1335f9fe3d65eb4e4d361ecdd998b34fae2ed65d5.png",
         "color": "f6f6f6ff"
@@ -1389,7 +1389,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 50.4,
-        "pickrate": 14.2,
+        "pickrate": 14.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
         "color": "fe8da8ff"
@@ -1411,7 +1411,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 47.4,
-        "pickrate": 8.9,
+        "pickrate": 9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c93b5f0a528c40473188f77cc2a267aee7d5b6cf5c9e104105d634b4388674e2.png",
         "color": "445275ff"
@@ -1488,7 +1488,7 @@
         "role": "SUPPORT",
         "subrole": "tactician",
         "winrate": 45.7,
-        "pickrate": 21.4,
+        "pickrate": 21.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/985b06beae46b7ba3ca87d1512d0fc62ca7f206ceca58ef16fc44d43a1cc84ed.png",
         "color": "48699eff"
@@ -1520,7 +1520,7 @@
         "name": "Doctrine",
         "role": "SUPPORT",
         "subrole": "survivor",
-        "winrate": 47.4,
+        "winrate": 47.5,
         "pickrate": 8.2,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2492a15c575c12314907d0d77501ec337b4d56796bc7f03e5dfb50d415612bae.png",
@@ -1532,7 +1532,7 @@
         "role": "SUPPORT",
         "subrole": "survivor",
         "winrate": 50.6,
-        "pickrate": 4.6,
+        "pickrate": 4.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ce42d1455e03e79f321345fea84b27a8918b5db8bd7ab9b2ca9e569606ede9e4.png",
         "color": "a58c54ff"
@@ -1675,7 +1675,7 @@
         "role": "TANK",
         "subrole": "initiator",
         "winrate": 45.3,
-        "pickrate": 7.7,
+        "pickrate": 7.8,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/df5a5532862d9292634fb3dc0e51a4705aa601de65e5e815513ccc663d84de56.png",
         "color": "fc79bdff"
@@ -1741,7 +1741,7 @@
         "role": "TANK",
         "subrole": "bruiser",
         "winrate": 46.6,
-        "pickrate": 10.6,
+        "pickrate": 10.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a73958a28551f5254f3ab3f97c5f5f8d698a95c0b6a515d1a2b1caac169205a6.png",
         "color": "106f04ff"
@@ -1897,7 +1897,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 46.7,
-        "pickrate": 5.2,
+        "pickrate": 5.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/811963897c352d9f178bec882d94bd0281074feee7c429c5145b6b8ea8ebe862.png",
         "color": "3f93ffff"
@@ -1908,7 +1908,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 10.3,
+        "pickrate": 10.4,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/156b12c20b1aea872c1eeb5bb37a7de1047b2ab30ecefd0663a8925badde1ea8.png",
         "color": "80fb00ff"
@@ -1918,8 +1918,8 @@
         "name": "Hanzo",
         "role": "DAMAGE",
         "subrole": "sharpshooter",
-        "winrate": 49.4,
-        "pickrate": 8.8,
+        "winrate": 49.5,
+        "pickrate": 8.9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
@@ -1930,7 +1930,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 49.3,
-        "pickrate": 30.3,
+        "pickrate": 29.5,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
         "color": "3e2f2fff"
@@ -1940,7 +1940,7 @@
         "name": "Junkrat",
         "role": "DAMAGE",
         "subrole": "specialist",
-        "winrate": 53.1,
+        "winrate": 53,
         "pickrate": 12.6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7660b9fc6f25f30858fdd8797fe0d52b2306f1e78fef99843f58a274e69af046.png",
@@ -1952,7 +1952,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 54,
-        "pickrate": 7.6,
+        "pickrate": 7.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a55ced3bd597fb08e0fde9dc007f8543ac616ba98ca3db9b0e4d871a8ae17f8.png",
         "color": "469af0ff"
@@ -1974,7 +1974,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 5.9,
+        "pickrate": 6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/dc6ff07ac790c00dc95a40882449617bb6e0e38906b353a630cffe0c815270a9.png",
         "color": "5e001aff"
@@ -1984,8 +1984,8 @@
         "name": "Shion",
         "role": "DAMAGE",
         "subrole": "flanker",
-        "winrate": 50.8,
-        "pickrate": 11.2,
+        "winrate": 50.7,
+        "pickrate": 11.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/070481cf871590a2b45a51d1335f9fe3d65eb4e4d361ecdd998b34fae2ed65d5.png",
         "color": "f6f6f6ff"
@@ -1996,7 +1996,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 50.4,
-        "pickrate": 14.2,
+        "pickrate": 14.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
         "color": "fe8da8ff"
@@ -2018,7 +2018,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 47.4,
-        "pickrate": 8.9,
+        "pickrate": 9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c93b5f0a528c40473188f77cc2a267aee7d5b6cf5c9e104105d634b4388674e2.png",
         "color": "445275ff"
@@ -2095,7 +2095,7 @@
         "role": "SUPPORT",
         "subrole": "tactician",
         "winrate": 45.7,
-        "pickrate": 21.4,
+        "pickrate": 21.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/985b06beae46b7ba3ca87d1512d0fc62ca7f206ceca58ef16fc44d43a1cc84ed.png",
         "color": "48699eff"
@@ -2127,7 +2127,7 @@
         "name": "Doctrine",
         "role": "SUPPORT",
         "subrole": "survivor",
-        "winrate": 47.4,
+        "winrate": 47.5,
         "pickrate": 8.2,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2492a15c575c12314907d0d77501ec337b4d56796bc7f03e5dfb50d415612bae.png",
@@ -2139,7 +2139,7 @@
         "role": "SUPPORT",
         "subrole": "survivor",
         "winrate": 50.6,
-        "pickrate": 4.6,
+        "pickrate": 4.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ce42d1455e03e79f321345fea84b27a8918b5db8bd7ab9b2ca9e569606ede9e4.png",
         "color": "a58c54ff"
@@ -2282,7 +2282,7 @@
         "role": "TANK",
         "subrole": "initiator",
         "winrate": 45.3,
-        "pickrate": 7.7,
+        "pickrate": 7.8,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/df5a5532862d9292634fb3dc0e51a4705aa601de65e5e815513ccc663d84de56.png",
         "color": "fc79bdff"
@@ -2348,7 +2348,7 @@
         "role": "TANK",
         "subrole": "bruiser",
         "winrate": 46.6,
-        "pickrate": 10.6,
+        "pickrate": 10.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a73958a28551f5254f3ab3f97c5f5f8d698a95c0b6a515d1a2b1caac169205a6.png",
         "color": "106f04ff"
@@ -2506,7 +2506,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 46.7,
-        "pickrate": 5.2,
+        "pickrate": 5.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/811963897c352d9f178bec882d94bd0281074feee7c429c5145b6b8ea8ebe862.png",
         "color": "3f93ffff"
@@ -2517,7 +2517,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 10.3,
+        "pickrate": 10.4,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/156b12c20b1aea872c1eeb5bb37a7de1047b2ab30ecefd0663a8925badde1ea8.png",
         "color": "80fb00ff"
@@ -2527,8 +2527,8 @@
         "name": "Hanzo",
         "role": "DAMAGE",
         "subrole": "sharpshooter",
-        "winrate": 49.4,
-        "pickrate": 8.8,
+        "winrate": 49.5,
+        "pickrate": 8.9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
@@ -2539,7 +2539,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 49.3,
-        "pickrate": 30.3,
+        "pickrate": 29.5,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
         "color": "3e2f2fff"
@@ -2549,7 +2549,7 @@
         "name": "Junkrat",
         "role": "DAMAGE",
         "subrole": "specialist",
-        "winrate": 53.1,
+        "winrate": 53,
         "pickrate": 12.6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7660b9fc6f25f30858fdd8797fe0d52b2306f1e78fef99843f58a274e69af046.png",
@@ -2561,7 +2561,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 54,
-        "pickrate": 7.6,
+        "pickrate": 7.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a55ced3bd597fb08e0fde9dc007f8543ac616ba98ca3db9b0e4d871a8ae17f8.png",
         "color": "469af0ff"
@@ -2583,7 +2583,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 5.9,
+        "pickrate": 6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/dc6ff07ac790c00dc95a40882449617bb6e0e38906b353a630cffe0c815270a9.png",
         "color": "5e001aff"
@@ -2593,8 +2593,8 @@
         "name": "Shion",
         "role": "DAMAGE",
         "subrole": "flanker",
-        "winrate": 50.8,
-        "pickrate": 11.2,
+        "winrate": 50.7,
+        "pickrate": 11.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/070481cf871590a2b45a51d1335f9fe3d65eb4e4d361ecdd998b34fae2ed65d5.png",
         "color": "f6f6f6ff"
@@ -2605,7 +2605,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 50.4,
-        "pickrate": 14.2,
+        "pickrate": 14.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
         "color": "fe8da8ff"
@@ -2627,7 +2627,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 47.4,
-        "pickrate": 8.9,
+        "pickrate": 9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c93b5f0a528c40473188f77cc2a267aee7d5b6cf5c9e104105d634b4388674e2.png",
         "color": "445275ff"
@@ -2704,7 +2704,7 @@
         "role": "SUPPORT",
         "subrole": "tactician",
         "winrate": 45.7,
-        "pickrate": 21.4,
+        "pickrate": 21.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/985b06beae46b7ba3ca87d1512d0fc62ca7f206ceca58ef16fc44d43a1cc84ed.png",
         "color": "48699eff"
@@ -2736,7 +2736,7 @@
         "name": "Doctrine",
         "role": "SUPPORT",
         "subrole": "survivor",
-        "winrate": 47.4,
+        "winrate": 47.5,
         "pickrate": 8.2,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2492a15c575c12314907d0d77501ec337b4d56796bc7f03e5dfb50d415612bae.png",
@@ -2748,7 +2748,7 @@
         "role": "SUPPORT",
         "subrole": "survivor",
         "winrate": 50.6,
-        "pickrate": 4.6,
+        "pickrate": 4.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ce42d1455e03e79f321345fea84b27a8918b5db8bd7ab9b2ca9e569606ede9e4.png",
         "color": "a58c54ff"
@@ -2891,7 +2891,7 @@
         "role": "TANK",
         "subrole": "initiator",
         "winrate": 45.3,
-        "pickrate": 7.7,
+        "pickrate": 7.8,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/df5a5532862d9292634fb3dc0e51a4705aa601de65e5e815513ccc663d84de56.png",
         "color": "fc79bdff"
@@ -2957,7 +2957,7 @@
         "role": "TANK",
         "subrole": "bruiser",
         "winrate": 46.6,
-        "pickrate": 10.6,
+        "pickrate": 10.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a73958a28551f5254f3ab3f97c5f5f8d698a95c0b6a515d1a2b1caac169205a6.png",
         "color": "106f04ff"
@@ -3113,7 +3113,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 46.7,
-        "pickrate": 5.2,
+        "pickrate": 5.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/811963897c352d9f178bec882d94bd0281074feee7c429c5145b6b8ea8ebe862.png",
         "color": "3f93ffff"
@@ -3124,7 +3124,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 10.3,
+        "pickrate": 10.4,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/156b12c20b1aea872c1eeb5bb37a7de1047b2ab30ecefd0663a8925badde1ea8.png",
         "color": "80fb00ff"
@@ -3134,8 +3134,8 @@
         "name": "Hanzo",
         "role": "DAMAGE",
         "subrole": "sharpshooter",
-        "winrate": 49.4,
-        "pickrate": 8.8,
+        "winrate": 49.5,
+        "pickrate": 8.9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
         "color": "b2a865ff"
@@ -3146,7 +3146,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 49.3,
-        "pickrate": 30.3,
+        "pickrate": 29.5,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png",
         "color": "3e2f2fff"
@@ -3156,7 +3156,7 @@
         "name": "Junkrat",
         "role": "DAMAGE",
         "subrole": "specialist",
-        "winrate": 53.1,
+        "winrate": 53,
         "pickrate": 12.6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7660b9fc6f25f30858fdd8797fe0d52b2306f1e78fef99843f58a274e69af046.png",
@@ -3168,7 +3168,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 54,
-        "pickrate": 7.6,
+        "pickrate": 7.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a55ced3bd597fb08e0fde9dc007f8543ac616ba98ca3db9b0e4d871a8ae17f8.png",
         "color": "469af0ff"
@@ -3190,7 +3190,7 @@
         "role": "DAMAGE",
         "subrole": "flanker",
         "winrate": 51.8,
-        "pickrate": 5.9,
+        "pickrate": 6,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/dc6ff07ac790c00dc95a40882449617bb6e0e38906b353a630cffe0c815270a9.png",
         "color": "5e001aff"
@@ -3200,8 +3200,8 @@
         "name": "Shion",
         "role": "DAMAGE",
         "subrole": "flanker",
-        "winrate": 50.8,
-        "pickrate": 11.2,
+        "winrate": 50.7,
+        "pickrate": 11.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/070481cf871590a2b45a51d1335f9fe3d65eb4e4d361ecdd998b34fae2ed65d5.png",
         "color": "f6f6f6ff"
@@ -3212,7 +3212,7 @@
         "role": "DAMAGE",
         "subrole": "recon",
         "winrate": 50.4,
-        "pickrate": 14.2,
+        "pickrate": 14.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
         "color": "fe8da8ff"
@@ -3234,7 +3234,7 @@
         "role": "DAMAGE",
         "subrole": "specialist",
         "winrate": 47.4,
-        "pickrate": 8.9,
+        "pickrate": 9,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c93b5f0a528c40473188f77cc2a267aee7d5b6cf5c9e104105d634b4388674e2.png",
         "color": "445275ff"
@@ -3311,7 +3311,7 @@
         "role": "SUPPORT",
         "subrole": "tactician",
         "winrate": 45.7,
-        "pickrate": 21.4,
+        "pickrate": 21.3,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/985b06beae46b7ba3ca87d1512d0fc62ca7f206ceca58ef16fc44d43a1cc84ed.png",
         "color": "48699eff"
@@ -3343,7 +3343,7 @@
         "name": "Doctrine",
         "role": "SUPPORT",
         "subrole": "survivor",
-        "winrate": 47.4,
+        "winrate": 47.5,
         "pickrate": 8.2,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2492a15c575c12314907d0d77501ec337b4d56796bc7f03e5dfb50d415612bae.png",
@@ -3355,7 +3355,7 @@
         "role": "SUPPORT",
         "subrole": "survivor",
         "winrate": 50.6,
-        "pickrate": 4.6,
+        "pickrate": 4.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ce42d1455e03e79f321345fea84b27a8918b5db8bd7ab9b2ca9e569606ede9e4.png",
         "color": "a58c54ff"
@@ -3498,7 +3498,7 @@
         "role": "TANK",
         "subrole": "initiator",
         "winrate": 45.3,
-        "pickrate": 7.7,
+        "pickrate": 7.8,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/df5a5532862d9292634fb3dc0e51a4705aa601de65e5e815513ccc663d84de56.png",
         "color": "fc79bdff"
@@ -3564,7 +3564,7 @@
         "role": "TANK",
         "subrole": "bruiser",
         "winrate": 46.6,
-        "pickrate": 10.6,
+        "pickrate": 10.7,
         "banrate": 0,
         "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a73958a28551f5254f3ab3f97c5f5f8d698a95c0b6a515d1a2b1caac169205a6.png",
         "color": "106f04ff"
